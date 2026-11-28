@@ -961,9 +961,9 @@ Create a [Pull Request](https://github.com/yourusername/Credit_Card_Fraud_Detect
 - Documentation enhancements
 
 ### Contact
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [github.com/yourusername](https://github.com/yourusername)
+- 📧 Email:    Sashmit796@gmail.com
+- 💼 LinkedIn:https://www.linkedin.com/in/ashmitshukla/
+- 🐙 GitHub: https://github.com/Ashushukla007
 
 ---
 
@@ -1037,4 +1037,4 @@ curl http://localhost:8000/api/health
 
 ---
 
-*This README is part of the Credit Card Fraud Detection System portfolio project. For questions or contributions, please visit the [GitHub repository](https://github.com/yourusername/Credit_Card_Fraud_Detection_Project).*
+*This README is part of the Credit Card Fraud Detection System portfolio project. For questions or contributions, please visit the [GitHub repository](https://github.com/Ashushukla007/Credit_Card_Fraud_Detection_Project).*
